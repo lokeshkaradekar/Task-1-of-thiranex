@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Contact | Alex Rivera &mdash; Frontend Engineer</title>
+  <meta name="description" content="Get in touch with Alex Rivera for frontend development, accessibility consulting, or collaboration opportunities." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://www.alexrivera.dev/contact.html" />
+  <meta name="author" content="Alex Rivera" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Contact | Alex Rivera" />
+  <meta property="og:description" content="Get in touch for frontend development, accessibility consulting, or collaboration opportunities." />
+  <meta property="og:url" content="https://www.alexrivera.dev/contact.html" />
+  <meta property="og:site_name" content="Alex Rivera Portfolio" />
+  <meta property="og:image" content="https://www.alexrivera.dev/images/og-cover.jpg" />
+  <meta property="og:locale" content="en_US" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Contact | Alex Rivera" />
+  <meta name="twitter:description" content="Get in touch for frontend development, accessibility consulting, or collaboration opportunities." />
+  <meta name="twitter:image" content="https://www.alexrivera.dev/images/og-cover.jpg" />
+
+  <link rel="icon" href="/images/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="/images/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png" />
+
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="/index.html">
+        <span class="brand__mark">&lt;/&gt;</span> Alex Rivera
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        aria-expanded="false"
+        aria-controls="primary-nav-list"
+      >
+        <span class="nav-toggle__icon" aria-hidden="true"></span>
+        Menu
+      </button>
+
+      <nav class="primary-nav" aria-label="Primary">
+        <ul class="primary-nav__list" id="primary-nav-list">
+          <li><a href="/index.html">Home</a></li>
+          <li><a href="/about.html">About</a></li>
+          <li><a href="/projects.html">Projects</a></li>
+          <li><a href="/skills.html">Skills</a></li>
+          <li><a href="/resume.html">Resume</a></li>
+          <li><a href="/contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <section class="section" aria-labelledby="page-heading">
+      <div class="container">
+        <span class="section-heading__eyebrow">Let's Talk</span>
+        <h1 id="page-heading">Contact</h1>
+        <p class="hero__lede">
+          Have a project in mind, an accessibility audit request, or just want
+          to say hello? Send a message using the form below, or reach out
+          directly.
+        </p>
+      </div>
+    </section>
+
+    <section class="section section--alt" aria-labelledby="contact-form-heading">
+      <div class="container">
+        <div class="contact-layout">
+
+          <aside aria-labelledby="contact-info-heading">
+            <h2 id="contact-info-heading">Other Ways to Reach Me</h2>
+            <ul class="contact-info-list">
+              <li>
+                <span class="visually-hidden">Email:</span>
+                <a href="mailto:hello@alexrivera.dev">hello@alexrivera.dev</a>
+              </li>
+              <li>
+                <span class="visually-hidden">Phone:</span>
+                <a href="tel:+15125550142">+1 (512) 555-0142</a>
+              </li>
+              <li>
+                <span class="visually-hidden">LinkedIn:</span>
+                <a href="https://www.linkedin.com/in/alexrivera">linkedin.com/in/alexrivera<span class="visually-hidden"> (opens external site)</span></a>
+              </li>
+              <li>
+                <span class="visually-hidden">GitHub:</span>
+                <a href="https://github.com/alexrivera">github.com/alexrivera<span class="visually-hidden"> (opens external site)</span></a>
+              </li>
+            </ul>
+
+            <div class="callout" style="margin-top: var(--space-4);">
+              <h3>Response Time</h3>
+              <p>I typically reply within 2 business days. For urgent inquiries, email is fastest.</p>
+            </div>
+          </aside>
+
+          <div>
+            <h2 id="contact-form-heading" class="visually-hidden">Send a Message</h2>
+
+            <div
+              id="form-status"
+              class="form-status"
+              role="status"
+              aria-live="polite"
+            ></div>
+
+            <form id="contact-form" novalidate>
+              <fieldset>
+                <legend>Your Details</legend>
+
+                <div class="form-field">
+                  <label for="name">
+                    Full name <span class="required-flag" aria-hidden="true">*</span>
+                  </label>
+                  <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    autocomplete="name"
+                    required
+                    aria-required="true"
+                    aria-describedby="name-error"
+                    aria-invalid="false"
+                  />
+                  <p class="error-message" id="name-error" role="alert"></p>
+                </div>
+
+                <div class="form-field">
+                  <label for="email">
+                    Email address <span class="required-flag" aria-hidden="true">*</span>
+                  </label>
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    autocomplete="email"
+                    required
+                    aria-required="true"
+                    aria-describedby="email-error"
+                    aria-invalid="false"
+                  />
+                  <p class="error-message" id="email-error" role="alert"></p>
+                </div>
+              </fieldset>
+
+              <fieldset>
+                <legend>Your Message</legend>
+
+                <div class="form-field">
+                  <label for="subject">
+                    Subject <span class="required-flag" aria-hidden="true">*</span>
+                  </label>
+                  <input
+                    type="text"
+                    id="subject"
+                    name="subject"
+                    autocomplete="off"
+                    required
+                    aria-required="true"
+                    aria-describedby="subject-error"
+                    aria-invalid="false"
+                  />
+                  <p class="error-message" id="subject-error" role="alert"></p>
+                </div>
+
+                <div class="form-field">
+                  <label for="message">
+                    Message <span class="required-flag" aria-hidden="true">*</span>
+                  </label>
+                  <span class="hint" id="message-hint">Minimum 10 characters. Please include any relevant project details.</span>
+                  <textarea
+                    id="message"
+                    name="message"
+                    rows="6"
+                    required
+                    aria-required="true"
+                    aria-describedby="message-hint message-error"
+                    aria-invalid="false"
+                  ></textarea>
+                  <p class="error-message" id="message-error" role="alert"></p>
+                </div>
+              </fieldset>
+
+              <button type="submit" class="btn btn--primary">
+                Send message
+              </button>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="brand" style="color:#fff;">Alex Rivera</p>
+        <p>Frontend Engineer focused on accessible, standards-compliant web development.</p>
+      </div>
+
+      <nav aria-label="Footer">
+        <h2 class="visually-hidden">Site navigation</h2>
+        <ul class="footer-nav-list">
+          <li><a href="/about.html">About</a></li>
+          <li><a href="/projects.html">Projects</a></li>
+          <li><a href="/skills.html">Skills</a></li>
+          <li><a href="/resume.html">Resume</a></li>
+          <li><a href="/contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div>
+        <h2 class="visually-hidden">Connect</h2>
+        <ul class="social-list">
+          <li><a href="https://github.com/alexrivera">GitHub<span class="visually-hidden"> (opens external site)</span></a></li>
+          <li><a href="https://www.linkedin.com/in/alexrivera">LinkedIn<span class="visually-hidden"> (opens external site)</span></a></li>
+          <li><a href="mailto:hello@alexrivera.dev">Email</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Alex Rivera. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="/js/main.js" defer></script>
+</body>
+</html>

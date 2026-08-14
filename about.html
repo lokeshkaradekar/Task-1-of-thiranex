@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>About Alex Rivera | Frontend Engineer</title>
+  <meta name="description" content="Learn about Alex Rivera's background, values, and approach to building accessible, standards-compliant frontend web applications." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://www.alexrivera.dev/about.html" />
+  <meta name="author" content="Alex Rivera" />
+
+  <meta property="og:type" content="profile" />
+  <meta property="og:title" content="About Alex Rivera | Frontend Engineer" />
+  <meta property="og:description" content="Background, values, and approach to building accessible, standards-compliant frontend web applications." />
+  <meta property="og:url" content="https://www.alexrivera.dev/about.html" />
+  <meta property="og:site_name" content="Alex Rivera Portfolio" />
+  <meta property="og:image" content="https://www.alexrivera.dev/images/og-cover.jpg" />
+  <meta property="og:locale" content="en_US" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="About Alex Rivera | Frontend Engineer" />
+  <meta name="twitter:description" content="Background, values, and approach to building accessible, standards-compliant frontend web applications." />
+  <meta name="twitter:image" content="https://www.alexrivera.dev/images/og-cover.jpg" />
+
+  <link rel="icon" href="/images/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="/images/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png" />
+
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="/index.html">
+        <span class="brand__mark">&lt;/&gt;</span> Alex Rivera
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        aria-expanded="false"
+        aria-controls="primary-nav-list"
+      >
+        <span class="nav-toggle__icon" aria-hidden="true"></span>
+        Menu
+      </button>
+
+      <nav class="primary-nav" aria-label="Primary">
+        <ul class="primary-nav__list" id="primary-nav-list">
+          <li><a href="/index.html">Home</a></li>
+          <li><a href="/about.html" aria-current="page">About</a></li>
+          <li><a href="/projects.html">Projects</a></li>
+          <li><a href="/skills.html">Skills</a></li>
+          <li><a href="/resume.html">Resume</a></li>
+          <li><a href="/contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <section class="section" aria-labelledby="page-heading">
+      <div class="container">
+        <span class="section-heading__eyebrow">About Me</span>
+        <h1 id="page-heading">Hi, I'm Alex &mdash; I build the web for everyone.</h1>
+        <p class="hero__lede">
+          I'm a frontend engineer with a focus on inclusive design and durable,
+          standards-based code. My work sits at the intersection of engineering
+          rigor and empathy for the people who use what I build.
+        </p>
+      </div>
+    </section>
+
+    <section class="section section--alt" aria-labelledby="story-heading">
+      <div class="container">
+        <div class="contact-layout">
+          <div>
+            <h2 id="story-heading">My Story</h2>
+            <article>
+              <p>
+                I started building websites over a decade ago, and early on I learned
+                a lesson that shaped my entire career: a beautiful interface that
+                excludes someone isn't actually a good interface. That realization led
+                me to specialize in web accessibility, and today I bring that lens to
+                every project &mdash; from small marketing sites to complex, data-heavy
+                applications.
+              </p>
+              <p>
+                I've spent the last several years working with product and design
+                teams to close the gap between what's visually designed and what's
+                actually usable by everyone, including people using screen readers,
+                keyboard-only navigation, voice control, and other assistive
+                technologies.
+              </p>
+              <p>
+                Outside of client work, I contribute to open-source accessibility
+                tooling and mentor junior developers on writing semantic,
+                maintainable HTML from day one, rather than retrofitting
+                accessibility after launch.
+              </p>
+            </article>
+          </div>
+
+          <aside class="callout" aria-labelledby="values-heading">
+            <h2 id="values-heading">What I Value</h2>
+            <ul>
+              <li><strong>Semantic HTML first.</strong> The right element for the right job, before any styling or scripting.</li>
+              <li><strong>Inclusive by default.</strong> Accessibility isn't a feature flag &mdash; it's a baseline requirement.</li>
+              <li><strong>Performance as UX.</strong> Fast, lightweight pages respect users' time and data plans.</li>
+              <li><strong>Clear communication.</strong> Documented, readable code that the next developer can maintain.</li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="approach-heading">
+      <div class="container">
+        <div class="section-heading">
+          <h2 id="approach-heading">How I Work</h2>
+        </div>
+        <div class="card-grid card-grid--3">
+          <article class="card">
+            <div class="card__body">
+              <h3 class="card__title">1. Structure</h3>
+              <p>I start with content and semantic HTML outlines before any visual design, ensuring a logical reading order and heading hierarchy.</p>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card__body">
+              <h3 class="card__title">2. Build</h3>
+              <p>I implement with progressive enhancement: the core experience works without JavaScript, then is enhanced for capable browsers.</p>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card__body">
+              <h3 class="card__title">3. Verify</h3>
+              <p>Every page is tested with keyboard-only navigation, screen readers (NVDA/VoiceOver), and automated + manual audits.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="brand" style="color:#fff;">Alex Rivera</p>
+        <p>Frontend Engineer focused on accessible, standards-compliant web development.</p>
+      </div>
+
+      <nav aria-label="Footer">
+        <h2 class="visually-hidden">Site navigation</h2>
+        <ul class="footer-nav-list">
+          <li><a href="/about.html">About</a></li>
+          <li><a href="/projects.html">Projects</a></li>
+          <li><a href="/skills.html">Skills</a></li>
+          <li><a href="/resume.html">Resume</a></li>
+          <li><a href="/contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div>
+        <h2 class="visually-hidden">Connect</h2>
+        <ul class="social-list">
+          <li><a href="https://github.com/alexrivera">GitHub<span class="visually-hidden"> (opens external site)</span></a></li>
+          <li><a href="https://www.linkedin.com/in/alexrivera">LinkedIn<span class="visually-hidden"> (opens external site)</span></a></li>
+          <li><a href="mailto:hello@alexrivera.dev">Email</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Alex Rivera. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="/js/main.js" defer></script>
+</body>
+</html>

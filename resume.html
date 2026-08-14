@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Resume | Alex Rivera &mdash; Frontend Engineer</title>
+  <meta name="description" content="Work experience, education, and certifications for Alex Rivera, frontend engineer specializing in web accessibility." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://www.alexrivera.dev/resume.html" />
+  <meta name="author" content="Alex Rivera" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Resume | Alex Rivera" />
+  <meta property="og:description" content="Work experience, education, and certifications for Alex Rivera, frontend engineer." />
+  <meta property="og:url" content="https://www.alexrivera.dev/resume.html" />
+  <meta property="og:site_name" content="Alex Rivera Portfolio" />
+  <meta property="og:image" content="https://www.alexrivera.dev/images/og-cover.jpg" />
+  <meta property="og:locale" content="en_US" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Resume | Alex Rivera" />
+  <meta name="twitter:description" content="Work experience, education, and certifications for Alex Rivera, frontend engineer." />
+  <meta name="twitter:image" content="https://www.alexrivera.dev/images/og-cover.jpg" />
+
+  <link rel="icon" href="/images/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="/images/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png" />
+
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="/index.html">
+        <span class="brand__mark">&lt;/&gt;</span> Alex Rivera
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        aria-expanded="false"
+        aria-controls="primary-nav-list"
+      >
+        <span class="nav-toggle__icon" aria-hidden="true"></span>
+        Menu
+      </button>
+
+      <nav class="primary-nav" aria-label="Primary">
+        <ul class="primary-nav__list" id="primary-nav-list">
+          <li><a href="/index.html">Home</a></li>
+          <li><a href="/about.html">About</a></li>
+          <li><a href="/projects.html">Projects</a></li>
+          <li><a href="/skills.html">Skills</a></li>
+          <li><a href="/resume.html" aria-current="page">Resume</a></li>
+          <li><a href="/contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <section class="section" aria-labelledby="page-heading">
+      <div class="container">
+        <span class="section-heading__eyebrow">Experience</span>
+        <h1 id="page-heading">Resume</h1>
+        <p class="hero__lede">
+          A summary of my professional experience and education. You can also
+          download a formatted PDF copy for offline reading or applications.
+        </p>
+        <p>
+          <a
+            class="btn btn--primary"
+            href="/assets/alex-rivera-resume.pdf"
+            download
+          >
+            Download PDF resume
+            <span class="visually-hidden">(opens a downloadable PDF file, approximately 180 KB)</span>
+          </a>
+        </p>
+      </div>
+    </section>
+
+    <section class="section section--alt" aria-labelledby="experience-heading">
+      <div class="container">
+        <h2 id="experience-heading">Work Experience</h2>
+        <ol class="timeline">
+          <li>
+            <span class="timeline__date">2023 &ndash; Present</span>
+            <h3>Senior Frontend Engineer</h3>
+            <p class="timeline__org">Northwind Digital &middot; Remote</p>
+            <p>
+              Lead frontend architecture for a suite of B2B SaaS products,
+              establishing accessibility standards adopted company-wide.
+              Reduced average page load time by 40% and brought all core
+              flows to WCAG 2.2 AA compliance.
+            </p>
+          </li>
+          <li>
+            <span class="timeline__date">2020 &ndash; 2023</span>
+            <h3>Frontend Engineer</h3>
+            <p class="timeline__org">Beacon Studio &middot; Austin, TX</p>
+            <p>
+              Built and maintained client-facing marketing sites and web
+              applications using React and vanilla JavaScript. Introduced
+              automated accessibility testing (axe-core) into the CI
+              pipeline, catching issues pre-merge.
+            </p>
+          </li>
+          <li>
+            <span class="timeline__date">2018 &ndash; 2020</span>
+            <h3>Junior Web Developer</h3>
+            <p class="timeline__org">Clearwater Agency &middot; Austin, TX</p>
+            <p>
+              Developed responsive WordPress and static HTML/CSS sites for
+              small business clients, focusing on cross-browser compatibility
+              and mobile performance.
+            </p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="education-heading">
+      <div class="container">
+        <h2 id="education-heading">Education &amp; Certifications</h2>
+        <ol class="timeline">
+          <li>
+            <span class="timeline__date">2022</span>
+            <h3>Certified Professional in Accessibility Core Competencies (CPACC)</h3>
+            <p class="timeline__org">International Association of Accessibility Professionals</p>
+          </li>
+          <li>
+            <span class="timeline__date">2014 &ndash; 2018</span>
+            <h3>B.S. in Computer Science</h3>
+            <p class="timeline__org">University of Texas at Austin</p>
+            <p>Focus on human-computer interaction and web technologies.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="brand" style="color:#fff;">Alex Rivera</p>
+        <p>Frontend Engineer focused on accessible, standards-compliant web development.</p>
+      </div>
+
+      <nav aria-label="Footer">
+        <h2 class="visually-hidden">Site navigation</h2>
+        <ul class="footer-nav-list">
+          <li><a href="/about.html">About</a></li>
+          <li><a href="/projects.html">Projects</a></li>
+          <li><a href="/skills.html">Skills</a></li>
+          <li><a href="/resume.html">Resume</a></li>
+          <li><a href="/contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div>
+        <h2 class="visually-hidden">Connect</h2>
+        <ul class="social-list">
+          <li><a href="https://github.com/alexrivera">GitHub<span class="visually-hidden"> (opens external site)</span></a></li>
+          <li><a href="https://www.linkedin.com/in/alexrivera">LinkedIn<span class="visually-hidden"> (opens external site)</span></a></li>
+          <li><a href="mailto:hello@alexrivera.dev">Email</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Alex Rivera. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="/js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,2 @@
+Add your resume as: alex-rivera-resume.pdf
+This is linked from resume.html's "Download PDF resume" button.

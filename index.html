@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Primary SEO -->
+  <title>Alex Rivera | Frontend Engineer &amp; Accessibility Specialist</title>
+  <meta name="description" content="Alex Rivera is a frontend engineer specializing in accessible, high-performance web applications. Explore projects, skills, and experience." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://www.alexrivera.dev/" />
+  <meta name="author" content="Alex Rivera" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Alex Rivera | Frontend Engineer & Accessibility Specialist" />
+  <meta property="og:description" content="Frontend engineer specializing in accessible, high-performance web applications. Explore projects, skills, and experience." />
+  <meta property="og:url" content="https://www.alexrivera.dev/" />
+  <meta property="og:site_name" content="Alex Rivera Portfolio" />
+  <meta property="og:image" content="https://www.alexrivera.dev/images/og-cover.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="en_US" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Alex Rivera | Frontend Engineer & Accessibility Specialist" />
+  <meta name="twitter:description" content="Frontend engineer specializing in accessible, high-performance web applications." />
+  <meta name="twitter:image" content="https://www.alexrivera.dev/images/og-cover.jpg" />
+  <meta name="twitter:image:alt" content="Alex Rivera portfolio cover image" />
+
+  <!-- Favicon -->
+  <link rel="icon" href="/images/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="/images/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png" />
+
+  <!-- Structured data: Person -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Alex Rivera",
+    "jobTitle": "Frontend Engineer",
+    "url": "https://www.alexrivera.dev/",
+    "sameAs": [
+      "https://github.com/alexrivera",
+      "https://www.linkedin.com/in/alexrivera",
+      "https://twitter.com/alexrivera"
+    ],
+    "knowsAbout": ["HTML5", "CSS3", "JavaScript", "Web Accessibility", "WCAG 2.2"]
+  }
+  </script>
+
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+
+  <!-- Skip link: first focusable element, WCAG 2.4.1 Bypass Blocks -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="/index.html">
+        <span class="brand__mark">&lt;/&gt;</span> Alex Rivera
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        aria-expanded="false"
+        aria-controls="primary-nav-list"
+      >
+        <span class="nav-toggle__icon" aria-hidden="true"></span>
+        Menu
+      </button>
+
+      <nav class="primary-nav" aria-label="Primary">
+        <ul class="primary-nav__list" id="primary-nav-list">
+          <li><a href="/index.html" aria-current="page">Home</a></li>
+          <li><a href="/about.html">About</a></li>
+          <li><a href="/projects.html">Projects</a></li>
+          <li><a href="/skills.html">Skills</a></li>
+          <li><a href="/resume.html">Resume</a></li>
+          <li><a href="/contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container hero__grid">
+        <div>
+          <h1 id="hero-heading">Building accessible, high-performance web experiences.</h1>
+          <p class="hero__lede">
+            I'm Alex Rivera, a frontend engineer who designs and builds interfaces that
+            work for every user &mdash; regardless of device, connection speed, or ability.
+            I specialize in semantic HTML, WCAG 2.2 compliance, and fast, maintainable code.
+          </p>
+          <div class="btn-group">
+            <a class="btn btn--primary" href="/projects.html">View my projects</a>
+            <a class="btn btn--secondary" href="/contact.html">Get in touch</a>
+          </div>
+        </div>
+        <div>
+          <img
+            class="hero__photo"
+            src="/images/profile-photo.jpg"
+            alt="Portrait of Alex Rivera smiling, seated at a desk with a laptop"
+            width="600"
+            height="600"
+            fetchpriority="high"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick intro / value proposition -->
+    <section class="section section--alt" aria-labelledby="intro-heading">
+      <div class="container">
+        <h2 id="intro-heading" class="visually-hidden">About my approach</h2>
+        <div class="card-grid card-grid--3">
+          <article class="card">
+            <div class="card__body">
+              <h3 class="card__title">Accessibility-first</h3>
+              <p>Every interface I ship is tested against WCAG 2.2 AA criteria, keyboard navigation, and screen readers &mdash; not bolted on afterward.</p>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card__body">
+              <h3 class="card__title">Performance-driven</h3>
+              <p>Lean, semantic markup and optimized assets mean fast load times and high Core Web Vitals scores.</p>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card__body">
+              <h3 class="card__title">Standards-compliant</h3>
+              <p>W3C-valid HTML5, structured data, and clean architecture that's easy for teams to maintain long-term.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured projects -->
+    <section class="section" aria-labelledby="featured-heading">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-heading__eyebrow">Selected work</span>
+          <h2 id="featured-heading">Featured Projects</h2>
+        </div>
+
+        <div class="card-grid">
+          <article class="card">
+            <img
+              class="card__media"
+              src="/images/project-1.jpg"
+              alt="Screenshot of the TaskFlow web application dashboard showing a kanban board"
+              width="800"
+              height="450"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="card__body">
+              <h3 class="card__title">TaskFlow &mdash; Accessible Kanban App</h3>
+              <p class="card__meta">React &middot; TypeScript &middot; ARIA drag-and-drop</p>
+              <p>A fully keyboard-operable project management board built for teams that rely on assistive technology.</p>
+              <div class="card__links">
+                <a href="/projects.html#taskflow">View details</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <img
+              class="card__media"
+              src="/images/project-2.jpg"
+              alt="Screenshot of the GreenCart storefront homepage with product grid"
+              width="800"
+              height="450"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="card__body">
+              <h3 class="card__title">GreenCart &mdash; E-commerce Storefront</h3>
+              <p class="card__meta">Next.js &middot; Node.js &middot; Stripe</p>
+              <p>A high-conversion storefront optimized for Core Web Vitals and screen-reader checkout flows.</p>
+              <div class="card__links">
+                <a href="/projects.html#greencart">View details</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p><a class="btn btn--secondary" href="/projects.html">See all projects</a></p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="brand" style="color:#fff;">Alex Rivera</p>
+        <p>Frontend Engineer focused on accessible, standards-compliant web development.</p>
+      </div>
+
+      <nav aria-label="Footer">
+        <h2 class="visually-hidden">Site navigation</h2>
+        <ul class="footer-nav-list">
+          <li><a href="/about.html">About</a></li>
+          <li><a href="/projects.html">Projects</a></li>
+          <li><a href="/skills.html">Skills</a></li>
+          <li><a href="/resume.html">Resume</a></li>
+          <li><a href="/contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div>
+        <h2 class="visually-hidden">Connect</h2>
+        <ul class="social-list">
+          <li><a href="https://github.com/alexrivera">GitHub<span class="visually-hidden"> (opens external site)</span></a></li>
+          <li><a href="https://www.linkedin.com/in/alexrivera">LinkedIn<span class="visually-hidden"> (opens external site)</span></a></li>
+          <li><a href="mailto:hello@alexrivera.dev">Email</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span id="year">2026</span> Alex Rivera. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="/js/main.js" defer></script>
+</body>
+</html>

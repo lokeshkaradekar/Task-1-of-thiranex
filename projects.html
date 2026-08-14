@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Projects | Alex Rivera &mdash; Frontend Engineer</title>
+  <meta name="description" content="A selection of accessible, performance-optimized web applications built by Alex Rivera, including TaskFlow, GreenCart, and PulseBoard." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://www.alexrivera.dev/projects.html" />
+  <meta name="author" content="Alex Rivera" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Projects | Alex Rivera" />
+  <meta property="og:description" content="A selection of accessible, performance-optimized web applications by Alex Rivera." />
+  <meta property="og:url" content="https://www.alexrivera.dev/projects.html" />
+  <meta property="og:site_name" content="Alex Rivera Portfolio" />
+  <meta property="og:image" content="https://www.alexrivera.dev/images/og-cover.jpg" />
+  <meta property="og:locale" content="en_US" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Projects | Alex Rivera" />
+  <meta name="twitter:description" content="A selection of accessible, performance-optimized web applications by Alex Rivera." />
+  <meta name="twitter:image" content="https://www.alexrivera.dev/images/og-cover.jpg" />
+
+  <link rel="icon" href="/images/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="/images/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "Projects by Alex Rivera",
+    "url": "https://www.alexrivera.dev/projects.html"
+  }
+  </script>
+
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="/index.html">
+        <span class="brand__mark">&lt;/&gt;</span> Alex Rivera
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        aria-expanded="false"
+        aria-controls="primary-nav-list"
+      >
+        <span class="nav-toggle__icon" aria-hidden="true"></span>
+        Menu
+      </button>
+
+      <nav class="primary-nav" aria-label="Primary">
+        <ul class="primary-nav__list" id="primary-nav-list">
+          <li><a href="/index.html">Home</a></li>
+          <li><a href="/about.html">About</a></li>
+          <li><a href="/projects.html" aria-current="page">Projects</a></li>
+          <li><a href="/skills.html">Skills</a></li>
+          <li><a href="/resume.html">Resume</a></li>
+          <li><a href="/contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <section class="section" aria-labelledby="page-heading">
+      <div class="container">
+        <span class="section-heading__eyebrow">My Work</span>
+        <h1 id="page-heading">Projects</h1>
+        <p class="hero__lede">
+          A selection of applications where accessibility and performance were
+          treated as core requirements, not afterthoughts.
+        </p>
+      </div>
+    </section>
+
+    <section class="section section--alt" aria-labelledby="taskflow-heading" id="taskflow">
+      <div class="container">
+        <article>
+          <div class="section-heading">
+            <h2 id="taskflow-heading">TaskFlow &mdash; Accessible Kanban App</h2>
+            <p class="card__meta">React &middot; TypeScript &middot; ARIA drag-and-drop &middot; 2025</p>
+          </div>
+
+          <div class="contact-layout">
+            <img
+              src="/images/project-1.jpg"
+              alt="Screenshot of the TaskFlow kanban board with three columns: To Do, In Progress, and Done"
+              width="800"
+              height="450"
+              loading="lazy"
+              decoding="async"
+              class="card__media"
+              style="border-radius: var(--radius); border: 1px solid var(--color-border);"
+            />
+            <div>
+              <p>
+                TaskFlow is a project management board for teams who rely on
+                assistive technology. Rather than relying purely on mouse-driven
+                drag-and-drop, every card can be moved between columns using the
+                keyboard, with live-region announcements confirming each action
+                to screen reader users.
+              </p>
+              <h3>Key contributions</h3>
+              <ul>
+                <li>Implemented a keyboard-operable alternative to drag-and-drop using <code>aria-grabbed</code>-style patterns replaced with button-driven moves and live status updates.</li>
+                <li>Built a fully accessible modal task editor with proper focus trapping and return-focus behavior.</li>
+                <li>Achieved a 100 Lighthouse Accessibility score and zero axe-core violations.</li>
+              </ul>
+              <ul class="tag-list" aria-label="Technologies used">
+                <li>React</li>
+                <li>TypeScript</li>
+                <li>ARIA Live Regions</li>
+                <li>Vite</li>
+              </ul>
+              <div class="card__links">
+                <a href="https://github.com/alexrivera" class="btn btn--secondary">View code<span class="visually-hidden"> for TaskFlow on GitHub (opens external site)</span></a>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="greencart-heading" id="greencart">
+      <div class="container">
+        <article>
+          <div class="section-heading">
+            <h2 id="greencart-heading">GreenCart &mdash; E-commerce Storefront</h2>
+            <p class="card__meta">Next.js &middot; Node.js &middot; Stripe &middot; 2024</p>
+          </div>
+
+          <div class="contact-layout">
+            <img
+              src="/images/project-2.jpg"
+              alt="Screenshot of the GreenCart storefront homepage with a grid of sustainable product listings"
+              width="800"
+              height="450"
+              loading="lazy"
+              decoding="async"
+              class="card__media"
+              style="border-radius: var(--radius); border: 1px solid var(--color-border);"
+            />
+            <div>
+              <p>
+                GreenCart is a headless e-commerce storefront built for a
+                sustainable goods retailer. The project prioritized Core Web
+                Vitals and a checkout flow that remains fully operable via
+                keyboard and screen reader, including accessible error handling
+                for payment failures.
+              </p>
+              <h3>Key contributions</h3>
+              <ul>
+                <li>Reduced Largest Contentful Paint from 4.1s to 1.6s through image optimization and route-based code splitting.</li>
+                <li>Built an accessible multi-step checkout with clear form validation and error summaries.</li>
+                <li>Integrated structured data (Product, Offer schemas) to improve search visibility.</li>
+              </ul>
+              <ul class="tag-list" aria-label="Technologies used">
+                <li>Next.js</li>
+                <li>Node.js</li>
+                <li>Stripe</li>
+                <li>Schema.org</li>
+              </ul>
+              <div class="card__links">
+                <a href="https://github.com/alexrivera" class="btn btn--secondary">View code<span class="visually-hidden"> for GreenCart on GitHub (opens external site)</span></a>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section--alt" aria-labelledby="pulseboard-heading" id="pulseboard">
+      <div class="container">
+        <article>
+          <div class="section-heading">
+            <h2 id="pulseboard-heading">PulseBoard &mdash; Analytics Dashboard</h2>
+            <p class="card__meta">Vue 3 &middot; D3.js &middot; WCAG 2.2 AA &middot; 2023</p>
+          </div>
+
+          <div class="contact-layout">
+            <img
+              src="/images/project-3.jpg"
+              alt="Screenshot of the PulseBoard analytics dashboard showing line charts and data tables"
+              width="800"
+              height="450"
+              loading="lazy"
+              decoding="async"
+              class="card__media"
+              style="border-radius: var(--radius); border: 1px solid var(--color-border);"
+            />
+            <div>
+              <p>
+                PulseBoard visualizes real-time business metrics for
+                non-technical stakeholders. The main challenge was making
+                complex D3.js charts genuinely accessible &mdash; not just
+                visually present but understandable via screen reader.
+              </p>
+              <h3>Key contributions</h3>
+              <ul>
+                <li>Paired every chart with a programmatically associated, sortable data table as an accessible equivalent.</li>
+                <li>Implemented high-contrast and reduced-motion modes respecting user OS preferences.</li>
+                <li>Documented an internal accessibility pattern library adopted across three other product teams.</li>
+              </ul>
+              <ul class="tag-list" aria-label="Technologies used">
+                <li>Vue 3</li>
+                <li>D3.js</li>
+                <li>Pinia</li>
+                <li>Vitest</li>
+              </ul>
+              <div class="card__links">
+                <a href="https://github.com/alexrivera" class="btn btn--secondary">View code<span class="visually-hidden"> for PulseBoard on GitHub (opens external site)</span></a>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="brand" style="color:#fff;">Alex Rivera</p>
+        <p>Frontend Engineer focused on accessible, standards-compliant web development.</p>
+      </div>
+
+      <nav aria-label="Footer">
+        <h2 class="visually-hidden">Site navigation</h2>
+        <ul class="footer-nav-list">
+          <li><a href="/about.html">About</a></li>
+          <li><a href="/projects.html">Projects</a></li>
+          <li><a href="/skills.html">Skills</a></li>
+          <li><a href="/resume.html">Resume</a></li>
+          <li><a href="/contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div>
+        <h2 class="visually-hidden">Connect</h2>
+        <ul class="social-list">
+          <li><a href="https://github.com/alexrivera">GitHub<span class="visually-hidden"> (opens external site)</span></a></li>
+          <li><a href="https://www.linkedin.com/in/alexrivera">LinkedIn<span class="visually-hidden"> (opens external site)</span></a></li>
+          <li><a href="mailto:hello@alexrivera.dev">Email</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Alex Rivera. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="/js/main.js" defer></script>
+</body>
+</html>
